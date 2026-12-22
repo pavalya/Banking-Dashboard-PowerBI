@@ -20,9 +20,3 @@ Banking loan analysis dashboard built using Power BI.
 - Banking Dashboard .final.pbix - Power BI file
 - Loan_Fact.xlsx - Dataset
 - Banking Dashboard Report 1.docx - Project report
-
-## Key Insights
-- (unga findings inga ezhuthunga)
-
-## Author
-Pavalya J
